@@ -2,7 +2,7 @@
 
 Sitio estático de atención personal en León, Guanajuato.
 
-- Dominio: https://alejandrolopezjuarezg.com/
+- Dominio: https://alejandrojuarezlopez.com/
 - WhatsApp: 477 586 9398
 - Oficina: 477 214 6100, extensión 6130
 - Correo: alejandro.juarez@leonmotors.com.mx
